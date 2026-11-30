@@ -9238,6 +9238,12 @@
 - 分支与提交：`codex/default-python-sync` 将提交共享监控台账与本执行记录，提交消息为 `Sync November 30 shared automation ledgers`；`codex/windows-version-20260411` 将提交共享监控台账、Windows 转译状态台账与对应执行记录，提交消息为 `Sync November 30 Windows automation ledgers`。两分支均推送后核验远端 tip。
 - 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应 Windows 环境处理。
 
+## 2026-11-30 23:58:50 CST Windows 分支同步执行记录
+
+- `codex/windows-version-20260411` 已纳入共享监控台账、Windows 转译状态台账与本次 Windows 分支执行记录；对应提交消息为 `Sync November 30 Windows automation ledgers`。
+- Windows 状态最新条目确认 Mac / Windows 内容覆盖完整、内容性转译缺口为 `0`；未发现新的 Windows bridge、deployment 或 `.py` 实现文件。
+- 跳过 `.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件，以及无法在 macOS 主机执行的 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归。
+
 ## 2026-11-30 00:01:17 CST GitHub 夜间同步执行记录
 
 - 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-11-29 21:59:33 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此本轮允许同步。
