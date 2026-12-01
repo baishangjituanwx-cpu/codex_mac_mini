@@ -5532,6 +5532,43 @@
 - 是否达到“Mac / Windows 版本都齐全”:
   - 是（内容覆盖层面）。截至 `2026-11-27 20:56:34 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证和 Obsidian 回读仍待相应环境/连接处理。
 
+## 2026-11-28 21:56:34 CST (+0800)
+
+- 输入来源:
+  - 以上一条自动化记忆完成时间 `2026-11-27 22:04:48 CST` 为排他性下界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-11-28 17:13:12 CST`；期间所有相关批次均为 `0 added / 0 modified / 0 confirmably deleted`，没有新的未转译条目。
+  - 独立检查仓库受监控实现目录的 Git 状态与现有资产；未发现新的实现性变更。当前已跟踪资产仍为 `28` 个 `.ps1/.cmd/.bat`、`30` 个 `.sh`、`40` 个 JS/MJS/CJS；全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`。
+  - 已执行 `obsidian-knowledge-readback` 只读预检，但 SSH 到 `192.168.1.10:22` 被系统拒绝（`Operation not permitted`）；未读取任何 Obsidian Markdown，因此没有可提供的 Obsidian 相对路径，Vault 依据不可用。
+- 已完成的 Windows 补全:
+  - 本轮实际翻译 `0`：没有新增或修改的 PowerShell 启动器、Windows 路径处理、Windows 文档、键盘快捷键映射、命令包装器或仓库资产需要补全；未修改或删除 Mac / 通用实现。
+  - 监控账本确认最新批次没有仓库内 custom-skill 或 supporting-automation 行为变化，因此没有可转换的新增行为。
+- 未完成的补全:
+  - 内容性 Windows 转译缺口为 `0`；没有待迁移行为、删除项或缺失仓库资产。
+  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是内容翻译缺口。
+  - Obsidian 回读因 SSH 失败仍不可用；这是知识库核验缺口，不是仓库内容缺口。
+- 验证:
+  - 全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`；本轮目标状态文件与监控文件的 `git diff --check` 通过；受监控实现目录无本轮实现性 Git 变更。
+- 是否达到“Mac / Windows 版本都齐全”:
+  - 是（内容覆盖层面）。截至 `2026-11-28 17:13:12 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证和 Obsidian 回读仍待相应环境/连接处理。
+
+## 2026-11-28 22:00:04 CST (+0800)
+
+- 输入来源:
+  - 以上一条 Windows 转译状态记录 `2026-11-28 21:56:34 CST` 为状态边界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-11-28 21:19:03 CST`；期间所有 custom-skill / supporting-automation 行为批次均为 `0 added / 0 modified / 0 confirmably deleted`。
+  - `2026-11-28 20:23:54 CST` 仅记录外部 `/Users/baishangjituan/.codex/skills/__windows_translate_repo__/docs/automation/skill-change-monitor.md` 的镜像账本同步，不包含可转译的技能行为变化，故不新增 Windows 实现。
+  - 独立复核受监控实现目录与现有资产；无实现性 Git 变更，现有 `28` 个 `.ps1/.cmd/.bat`、`30` 个 `.sh`、`40` 个 JS/MJS/CJS 资产仍在。
+  - 已按 `obsidian-knowledge-readback` 执行只读预检，但 SSH 到 `192.168.1.10:22` 返回 `Operation not permitted`；未读取任何 Obsidian Markdown，因此没有可提供的 Obsidian 相对路径，Vault 中未找到可核实本轮结论的依据。
+- 已完成的 Windows 补全:
+  - 本轮实际翻译 `0`：没有新增或修改的 PowerShell 启动器、Windows 路径处理、Windows 文档、键盘快捷键映射、命令包装器或仓库资产需要补全；未修改或删除 Mac / 通用实现。
+  - 现有 Windows 覆盖保持完整；全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`，Node 静态检查为 `39/40` 通过。
+- 未完成的补全:
+  - 内容性 Windows 转译缺口为 `0`；没有待迁移行为、删除项或缺失仓库资产。
+  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是内容翻译缺口。
+  - `node --check` 的唯一既有失败仍为 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
+- 验证:
+  - `git diff --check -- docs/automation/windows-translation-status.md` 通过；受监控实现目录无本轮实现性 Git 变更。
+- 是否达到“Mac / Windows 版本都齐全”:
+  - 是（内容覆盖层面）。截至 `2026-11-28 21:19:03 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
+
 ## 2026-11-29 21:56:31 CST (+0800)
 
 - 输入来源:
@@ -5546,6 +5583,8 @@
   - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是内容翻译缺口。
   - `node --check` 为 `39/40` 通过；唯一既有失败仍是 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
   - Obsidian 回读因 SSH 失败仍不可用；这是知识库核验缺口，不是仓库内容缺口。
+- 验证:
+  - 受监控实现目录无本轮实现性 Git 变更；现有 `.ps1/.cmd/.bat`、`.sh` 与 Windows 文档/包装器资产均仍在。
 - 是否达到“Mac / Windows 版本都齐全”:
   - 是（内容覆盖层面）。截至 `2026-11-29 20:00:03 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
 
@@ -5563,13 +5602,33 @@
   - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是内容翻译缺口。
   - `node --check` 为 `39/40` 通过；唯一既有失败仍是 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
   - Obsidian 回读因 SSH 失败仍不可用；这是知识库核验缺口，不是仓库内容缺口。
+- 验证:
+  - `bash -n` 全部通过；目标状态文件与监控文件的 `git diff --check` 通过；受监控实现目录无本轮实现性 Git 变更。
 - 是否达到“Mac / Windows 版本都齐全”:
   - 是（内容覆盖层面）。截至 `2026-11-29 21:57:38 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
 
-## 2026-11-30 23:58:50 CST (+0800)
+## 2026-11-30 22:00:25 CST (+0800)
 
 - 输入来源:
-  - 以上一条 Windows 转译状态记录 `2026-11-29 21:59:33 CST` 为排他性下界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-11-30 21:54:55 CST`；没有晚于该边界的新监控条目，且可见最新批次仍为 `0 added / 0 modified / 0 confirmably deleted`，没有新的未转译条目。
+  - 以上一条 Windows 转译状态记录 `2026-11-29 21:59:33 CST` 为排他性下界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-11-30 21:54:55 CST`；期间所有 custom-skill / supporting-automation 行为批次均为 `0 added / 0 modified / 0 confirmably deleted`，没有新的未转译条目。
+  - 独立检查受监控实现目录与仓库资产；未发现新的实现性变更、删除或缺失，且未改动现有 Mac / 通用实现。当前已跟踪资产为 `28` 个 `.ps1/.cmd/.bat`、`30` 个 `.sh`、`40` 个 JS/MJS/CJS。
+  - 已按 `obsidian-knowledge-readback` 执行只读预检，但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，没有可提供的 Obsidian 相对路径，Vault 中未找到可核实本轮结论的依据。
+- 已完成的 Windows 补全:
+  - 本轮实际翻译 `0`：没有新增或修改的 PowerShell 启动器、Windows 路径处理、Windows 文档、键盘快捷键映射、命令包装器或仓库资产需要补全。
+  - 现有 Windows 覆盖保持完整；没有删除项或缺失资产。
+- 未完成的补全:
+  - 内容性 Windows 转译缺口为 `0`；没有待迁移行为。
+  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是本轮内容翻译缺口。
+  - `node --check` 为 `39/40` 通过；唯一既有失败仍是 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
+- 验证:
+  - 全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`；本轮目标状态文件与监控文件的 `git diff --check` 通过；受监控实现目录无本轮实现性 Git 变更。
+- 是否达到“Mac / Windows 版本都齐全”:
+  - 是（内容覆盖层面）。截至 `2026-11-30 21:54:55 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
+
+## 2026-11-30 22:03:37 CST (+0800)
+
+- 输入来源:
+  - 以上一条 Windows 转译状态记录 `2026-11-30 22:00:25 CST` 为排他性下界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-11-30 21:54:55 CST`；没有晚于该边界的新监控条目，且可见最新批次仍为 `0 added / 0 modified / 0 confirmably deleted`，没有新的未转译条目。
   - 独立检查受监控实现目录的 scoped Git 状态与 Windows 资产；没有实现性 Git 变更、删除或缺失。当前已跟踪资产为 `28` 个 `.ps1/.cmd/.bat`、`30` 个 `.sh`、`40` 个 JS/MJS/CJS；未改动现有 Mac / 通用实现。
   - 已按 `obsidian-knowledge-readback` 执行只读预检，但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，不能提供 Obsidian 相对路径，Vault 中未找到可核实本轮结论的依据。
 - 已完成的 Windows 补全:
@@ -5577,10 +5636,29 @@
   - 现有 Windows 覆盖保持完整；全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`。
 - 未完成的补全:
   - 内容性 Windows 转译缺口为 `0`；没有待迁移行为、删除项或缺失仓库资产。
-  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是内容翻译缺口。
+  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是本轮内容翻译缺口。
   - `node --check` 为 `39/40` 通过；唯一失败仍是既有 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
   - Obsidian 回读因 SSH 超时不可用；这是知识库核验缺口，不是仓库内容缺口。
 - 验证:
   - 全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`；本轮目标状态文件与监控文件的 `git diff --check` 通过；受监控实现目录无本轮实现性 Git 变更。
 - 是否达到“Mac / Windows 版本都齐全”:
   - 是（内容覆盖层面）。截至 `2026-11-30 21:54:55 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
+
+## 2026-12-01 22:03:28 CST (+0800)
+
+- 输入来源:
+  - 以上一条 Windows 转译状态记录 `2026-11-30 22:03:37 CST` 为排他性下界，复核 `skill-change-monitor.md` 至最新 monitor 条目 `2026-12-01 21:46:45 CST`；期间所有 custom-skill / supporting-automation 行为批次均为 `0 added / 0 modified / 0 confirmably deleted`，没有新的未转译条目。
+  - 独立核验受监控实现目录与仓库资产；未发现实现性 Git 变更、删除或缺失。当前已跟踪资产为 `28` 个 `.ps1/.cmd/.bat`、`30` 个 `.sh`、`40` 个 JS/MJS/CJS；未改动现有 Mac / 通用实现。
+  - 已按 `obsidian-knowledge-readback` 执行只读预检，但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，没有可提供的 Obsidian 相对路径，Vault 中未找到可核实本轮结论的依据。
+- 已完成的 Windows 补全:
+  - 本轮实际翻译 `0`：没有新增或修改的 PowerShell 启动器、Windows 路径处理、Windows 文档、键盘快捷键映射、命令包装器或仓库资产需要补全；没有删除 Mac / 通用实现。
+  - 现有 Windows 覆盖保持完整；全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`。
+- 未完成的补全:
+  - 内容性 Windows 转译缺口为 `0`；没有待迁移行为、删除项或缺失仓库资产。
+  - 当前 macOS 主机没有 `pwsh` 或 `powershell`，因此 Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归仍未验证；这是运行环境验证缺口，不是本轮内容翻译缺口。
+  - `node --check` 为 `39/40` 通过；唯一失败仍是既有 `skill-center/skills/develop-web-game/scripts/web_game_playwright_client.js` 的 ESM/CJS 配置不匹配，不属于本轮新增缺口。
+  - Obsidian 回读因 SSH 超时不可用；这是知识库核验缺口，不是仓库内容缺口。
+- 验证:
+  - 全部 `30` 个跟踪 `.sh` 文件通过 `bash -n`；本轮目标状态文件与监控文件的 `git diff --check` 通过；受监控实现目录无本轮实现性 Git 变更。
+- 是否达到“Mac / Windows 版本都齐全”:
+  - 是（内容覆盖层面）。截至 `2026-12-01 21:46:45 CST` 的最新 monitor 内容，今日 Mac 与 Windows 版本均已完整；仅 Windows 原生运行时验证、既有 Node 模块模式检查限制及 Obsidian 回读失败仍待相应环境/连接处理。
