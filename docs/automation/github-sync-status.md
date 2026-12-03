@@ -9234,6 +9234,14 @@
 
 - 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-02 21:58:18 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
 - Obsidian 回读：已执行 `obsidian-knowledge-readback` 只读预检（查询“GitHub 夜间同步 Windows Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮项目判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
+- 检查结果：未发现新的 Windows bridge、deployment 或 `.py` 实现文件；本轮仅追加执行记录。共享监控台账和 Windows 转译状态台账的最新增量已由并发同步提交 `a54e2a7` 纳入 Windows 分支。
+- 分支与提交：`codex/windows-version-20260411` 提交 `Record December 4 Windows sync verification`；推送后核验远端 tip。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的 Windows 实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应 Windows 环境处理。
+
+## 2026-12-04 00:00:00 CST (+0800) Windows 分支同步执行记录
+
+- 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-02 21:58:18 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
+- Obsidian 回读：已执行 `obsidian-knowledge-readback` 只读预检（查询“GitHub 夜间同步 Windows Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮项目判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
 - 检查结果：未发现新的 Windows bridge、deployment 或 `.py` 实现文件；本轮仅追加执行记录。共享监控台账和 Windows 转译状态台账的最新增量已由并发同步提交 `f9d6a96` 纳入默认分支。
 - 分支与提交：`codex/windows-version-20260411` 提交 `Record December 4 Windows sync verification`；推送后核验远端 tip。
 - 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的 Windows 实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应 Windows 环境处理。
