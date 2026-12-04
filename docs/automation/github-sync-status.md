@@ -1,5 +1,23 @@
 # GitHub Sync Status
 
+## 2026-12-05 00:00:00 CST (+0800) GitHub 夜间同步执行记录
+
+- 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-04 22:04:36 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
+- Obsidian 回读：已按 `obsidian-knowledge-readback` 执行只读预检（查询“GitHub 夜间同步 Windows 翻译 Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮项目判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
+- 检查结果：发现共享 `docs/automation/skill-change-monitor.md`、Windows `docs/automation/windows-translation-status.md` 及本执行记录的台账增量；未发现新的 generic Python takeover、Mac-compatible Python、Windows bridge、deployment 实现、`.py` 文件或未跟踪实现文件。
+- 分支与提交：`codex/default-python-sync` 将提交共享监控台账、Windows 转译状态台账与本执行记录；`codex/windows-version-20260411` 将同步对应 Windows 台账及本执行记录，并保留远端并发历史。提交消息、推送结果和远端 tip 将在提交后核验。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应 Windows 环境处理。
+
+## 2026-12-04 18:09:05 CST (+0800) 技能变更监控待同步批次
+
+- 发现 1 个待后续复核的支持自动化台账变更：`/Users/baishangjituan/.codex/skills/__windows_translate_repo__/docs/automation/skill-change-monitor.md` 在本轮基线后被刷新；其内容与仓库监控台账一致，未发现技能实现或语义变化。
+- 本批次为 `0 added / 1 modified / 0 confirmably deleted`，没有新增 `.py`；暂不提交仓库实现，后续同步时仅需确认该外部监控台账刷新是否应纳入目标分支。
+
+## 2026-12-04 16:04:34 CST (+0800) 技能变更监控待同步批次
+
+- 发现 1 个待后续复核的支持自动化台账变更：`/Users/baishangjituan/.codex/skills/__windows_translate_repo__/docs/automation/skill-change-monitor.md` 在本轮基线后追加了一次无技能变更的运行完成记录。
+- 本批次为 `0 added / 1 modified / 0 confirmably deleted`，没有新增 `.py`，没有技能实现或语义变化；暂不提交仓库实现，后续同步时仅需确认该外部监控台账是否应纳入目标分支。
+
 ## 2026-11-25 00:04:31 CST (+0800) GitHub 夜间同步执行记录
 
 - 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-11-24 22:03:19 CST (+0800)`，明确确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
