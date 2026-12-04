@@ -1,5 +1,13 @@
 # GitHub Sync Status
 
+## 2026-12-05 00:05:55 CST (+0800) Windows 分支同步执行记录
+
+- 前置判断：以仓库 `docs/automation/windows-translation-status.md` 最新 dated entry `2026-12-04 22:04:36 CST (+0800)` 为准，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
+- Obsidian 回读：已按 `obsidian-knowledge-readback` 执行只读预检，但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮项目判断的依据，也无可提供的 Obsidian 相对路径。
+- 检查结果：本 Windows 工作树干净且与远端对齐；未发现新的 Windows bridge、deployment、`.py` 实现或未跟踪实现文件。
+- 分支与提交：`codex/windows-version-20260411` 追加提交 `Record December 5 Windows sync verification` 并推送；默认分支本轮对应提交消息为 `Record December 5 GitHub sync verification`。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
+
 ## 2026-11-25 00:04:31 CST (+0800) GitHub 夜间同步执行记录
 
 - 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-11-24 22:03:19 CST (+0800)`，明确确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此允许同步。
