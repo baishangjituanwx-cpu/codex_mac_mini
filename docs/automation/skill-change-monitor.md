@@ -1,5 +1,41 @@
 # Skill Change Monitor
 
+## 2026-12-07 17:14:09 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T08:12:39.080Z` (`2026-12-07 16:12:39.080 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 12:19:09 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T03:10:34.848Z` (`2026-12-07 11:10:34.848 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 04:13:54 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T19:07:58.977Z` (`2026-12-07 03:07:58.977 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更 监控 自动化` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 00:56:20 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T15:52:56.403Z` (`2026-12-06 23:52:56.403 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控 自动化` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on local filesystem metadata, scoped Git audit, scheduler metadata, automation memory, and the monitor ledger.
+
 ## 2026-12-06 21:50:04 CST (+0800) — Run completion
 
 - Baseline: scheduler-provided previous-run checkpoint `2026-12-06T12:46:53.980Z` (`2026-12-06 20:46:53.980 CST`) was used as the exclusive lower bound.
@@ -7,6 +43,79 @@
 - Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, index, recent all-ref history, and tracked-deletion checks were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
 - New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
 - GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 16:24:23 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T07:22:08.825Z` (`2026-12-07 15:22:08.825 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 14:10:27 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T05:04:06.260Z` (`2026-12-07 13:04:06.260 CST`) was used as the exclusive lower bound.
+- Changes: 53 files under the system skill tree were touched at the same filesystem timestamp (`2026-12-07 14:07:29 CST`); content diffs are unavailable, so these are recorded as filesystem-observed modifications rather than confirmed semantic edits. No changes were found in the project `skills/`, `skill-center/`, or `automation/` trees.
+- Modified files (exact paths):
+  - `/Users/baishangjituan/.codex/skills/.system/.codex-system-skills.marker`
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/assets/statusline.py`
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/references/statusline.d.ts`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/LICENSE.txt`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen-small.svg`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen.png`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/cli.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/codex-network.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/image-api.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/prompting.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/sample-prompts.md`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/image_gen.py`
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/LICENSE.txt`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai-small.svg`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai.png`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/codex-self-knowledge.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/latest-model.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/mcp-diagnostics.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-migration.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-selection.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/official-docs.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/prompting-guide.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrade-guide.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/fetch-codex-manual.mjs`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info`
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs`
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator-small.svg`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator.png`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/license.txt`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/references/openai_yaml.md`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/generate_openai_yaml.py`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/init_skill.py`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/quick_validate.py`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/LICENSE.txt`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/SKILL.md`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/agents/openai.yaml`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer-small.svg`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer.png`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/github_utils.py`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py`
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/list-skills.py`
+- Deleted files: none confirmed. The unversioned external system-skill tree cannot independently prove standalone deletions; no deletion evidence was found.
+- New `.py` files: none confirmed. The 9 touched Python files are existing scripts: `statusline.py` (statusline provider), `image_gen.py` and `remove_chroma_key.py` (image generation/transparent-background helpers), `generate_openai_yaml.py`, `init_skill.py`, and `quick_validate.py` (skill creation/validation), plus `github_utils.py`, `install-skill-from-github.py`, and `list-skills.py` (GitHub skill installation/listing). They appear cross-platform Python/CLI utilities; none is clearly platform-specific from its interface.
+- Evidence: post-baseline filesystem mtime scan found only the 53 paths above, while scoped working-tree status and all-ref Git history for the project repository were empty.
+- GitHub sync status: updated with a note that this new system-skill refresh batch should later be synced.
 - Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
 
 ## 2026-12-06 19:47:47 CST (+0800) — Run completion
@@ -338764,3 +338873,535 @@
 - New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
 - GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
 - Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 00:09:11 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T15:06:25.826Z` (`2026-12-06 23:06:25.826 CST`) was used as the exclusive lower bound. The automation-memory file was absent at startup, so this completed run establishes a fresh checkpoint.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on local filesystem metadata, scoped Git audit, scheduler metadata, and the monitor ledger.
+
+## 2026-12-07 01:12:26 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T16:07:26.620Z` (`2026-12-07 00:07:26.620 CST`) was used as the exclusive lower bound. The automation-memory file was absent at startup, so this completed run establishes a fresh checkpoint.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required manifest preflight timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on local filesystem metadata, scoped Git audit, scheduler metadata, and the monitor ledger.
+
+## 2026-12-07 01:59:39 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T16:54:57.235Z` (`2026-12-07 00:54:57.235 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控 自动化` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on local filesystem metadata, scoped Git audit, scheduler metadata, automation memory, and the monitor ledger.
+
+## 2026-12-07 02:10:56 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T17:11:27.461Z` (`2026-12-07 01:11:27.461 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on local filesystem metadata, scoped Git audit, scheduler metadata, automation memory, and the monitor ledger.
+## 2026-12-07 02:53:34 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T17:53:58.038Z` (`2026-12-07 01:53:58 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped Git working-tree status and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控 自动化` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and the monitor ledger.
+
+## 2026-12-07 03:09:06 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T18:09:28.205Z` (`2026-12-07 02:09:28.205 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 19:18:29 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T10:17:40.144Z` (`2026-12-07 18:17:40.144 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink filesystem scans were empty; scoped repository working-tree status, tracked deletions, and all-ref Git history for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更监控 自动化 运行记录` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 03:51:35 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T18:52:58.790Z` (`2026-12-07 02:52:58.790 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree status and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 04:57:06 CST (+0800) — Run completion
+
+- Baseline: automation-memory checkpoint `2026-12-06T18:52:58.790Z` (`2026-12-07 02:52:58.790 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped Git history had no commits touching `skills/`, `skill-center/`, or `automation/` after the baseline. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply. Existing `.py` files were not reclassified as new.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更监控 GitHub 同步` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This audit relies on local filesystem metadata, scoped Git history, scheduler metadata, and automation memory.
+
+## 2026-12-07 05:08:47 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T20:12:29.748Z` (`2026-12-07 04:12:29.748 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 05:54:49 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T20:56:30.256Z` (`2026-12-07 04:56:30.256 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree status and Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更监控 GitHub 同步` timed out connecting to `192.168.1.10:22`. No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 06:12:42 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T21:08:00.429Z` (`2026-12-07 05:08:00.429 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, untracked-file, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 07:08:22 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T21:54:01.036Z` (`2026-12-07 05:54:01.036 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更监控 GitHub 同步` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 07:18:38 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T22:11:31.253Z` (`2026-12-07 06:11:31.253 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 08:03:51 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T23:00:31.862Z` (`2026-12-07 07:00:31.862 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更监控 自动化` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 08:14:43 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-06T23:13:01.994Z` (`2026-12-07 07:13:01.994 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, and all-ref history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and the monitor ledger.
+
+## 2026-12-07 09:00:46 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T00:03:02.698Z` (`2026-12-07 08:03:02.698 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scan was empty; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更监控 自动化` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 09:16:27 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T00:13:32.839Z` (`2026-12-07 08:13:32.839 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 10:07:13 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T01:00:03.451Z` (`2026-12-07 09:00:03.451 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 10:15:28 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T01:14:03.561Z` (`2026-12-07 09:14:03.561 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and the monitor ledger.
+
+## 2026-12-07 11:08:00 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T02:06:34.136Z` (`2026-12-07 10:06:34.136 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scan was empty; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更监控 自动化 同步状态` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 11:12:25 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T02:14:04.258Z` (`2026-12-07 10:14:04.258 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans were empty; scoped repository working-tree status and tracked-deletion checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 21:19:47 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T12:19:11.512Z` (`2026-12-07 20:19:11.512 CST`) was used as the exclusive lower bound.
+- Changes: 53 filesystem-observed modifications, `0 added / 0 confirmably deleted`. All changes were a same-batch refresh under `/Users/baishangjituan/.codex/skills/.system/`; no files changed in the project `skills/`, `skill-center/`, or `automation/` trees.
+- Exact changed paths and summaries:
+  - `/Users/baishangjituan/.codex/skills/.system/.codex-system-skills.marker` — modified; system-skill marker refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/SKILL.md` — modified; statusline skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/agents/openai.yaml` — modified; statusline agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/assets/statusline.py` — modified; statusline asset/helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/references/statusline.d.ts` — modified; statusline type reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/LICENSE.txt` — modified; image-generation license refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/SKILL.md` — modified; image-generation skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/agents/openai.yaml` — modified; image-generation agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen-small.svg` — modified; compact image-generation icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen.png` — modified; image-generation asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/cli.md` — modified; image-generation CLI reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/codex-network.md` — modified; image-generation network reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/image-api.md` — modified; image API reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/prompting.md` — modified; image prompting reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/sample-prompts.md` — modified; sample prompts reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/image_gen.py` — modified; image-generation CLI helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py` — modified; chroma-key removal helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/LICENSE.txt` — modified; OpenAI docs license refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/SKILL.md` — modified; OpenAI docs skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/agents/openai.yaml` — modified; OpenAI docs agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai-small.svg` — modified; compact OpenAI docs icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai.png` — modified; OpenAI docs asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/codex-self-knowledge.md` — modified; self-knowledge reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/latest-model.md` — modified; latest-model reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/mcp-diagnostics.md` — modified; MCP diagnostics reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-migration.md` — modified; model migration reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-selection.md` — modified; model selection reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/official-docs.md` — modified; official docs reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/prompting-guide.md` — modified; prompting guide refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrade-guide.md` — modified; upgrade guide refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md` — modified; GPT-6 Astra upgrade reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/fetch-codex-manual.mjs` — modified; Codex manual fetch helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info` — modified; latest-model resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs` — modified; CommonJS latest-model resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/SKILL.md` — modified; review-agent skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/agents/openai.yaml` — modified; review-agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/SKILL.md` — modified; skill-creator instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/agents/openai.yaml` — modified; skill-creator metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator-small.svg` — modified; compact skill-creator icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator.png` — modified; skill-creator asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/license.txt` — modified; skill-creator license refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/references/openai_yaml.md` — modified; OpenAI YAML reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/generate_openai_yaml.py` — modified; OpenAI YAML generator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/init_skill.py` — modified; skill initializer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/quick_validate.py` — modified; skill validator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/LICENSE.txt` — modified; skill-installer license refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/SKILL.md` — modified; skill-installer instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/agents/openai.yaml` — modified; skill-installer metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer-small.svg` — modified; compact skill-installer icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer.png` — modified; skill-installer asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/github_utils.py` — modified; GitHub utility refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py` — modified; GitHub skill installer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/list-skills.py` — modified; skill lister refreshed.
+- New `.py` files: none confirmable. The 9 Python paths touched above are existing utilities, classified as cross-platform CLI/helper code related to `create-statusline`, `imagegen`, `skill-creator`, and `skill-installer`; no platform-specific implementation was identified.
+- Deletions: none confirmable. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, and no repository status/history evidence supports a deletion.
+- GitHub sync status: updated with a pending-review note because this new external `.system` refresh batch should be reviewed during the next repository sync; these paths remain outside the project repository and are not automatically committed.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 12:05:51 CST (+0800) — Run completion
+## 2026-12-07 12:05:51 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T03:07:04.814Z` (`2026-12-07 11:07:04.814 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 13:04:49 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T04:05:05.643Z` (`2026-12-07 12:05:05.643 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime/ctime scans were empty; scoped repository working-tree status and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 13:19:27 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T04:17:35.754Z` (`2026-12-07 12:17:35.754 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime/ctime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The nested repository under `/Users/baishangjituan/.codex/skills/` had no matching Git-history or working-tree changes. The external `/Users/baishangjituan/.codex/skills/` tree is otherwise unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 14:22:01 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T05:18:36.354Z` (`2026-12-07 13:18:36.354 CST`) was used as the exclusive lower bound.
+- Changes: `53 modified / 0 added / 0 confirmably deleted` bundled system-skill files under `/Users/baishangjituan/.codex/skills/.system/`, all touched at `2026-12-07 14:07:29 CST`; the exact path list and file-purpose review are already recorded in the `2026-12-07 14:10:27 CST` entry above. No changes were found in the project `skills/`, `skill-center/`, or `automation/` trees.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans confirm the already-recorded system-skill batch; scoped repository working-tree status and all-ref Git history checks for `skills/`, `skill-center/`, and `automation/` were empty. The external `/Users/baishangjituan/.codex/skills/` tree is otherwise unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none confirmed. The batch touched nine existing cross-platform Python/CLI utilities; their purposes and classifications are recorded in the `2026-12-07 14:10:27 CST` entry.
+- GitHub sync status: the new batch was already noted in `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` at `2026-12-07 14:10:27 CST`; no duplicate note was added by this run.
+- Obsidian readback: required preflight query `技能 变更 监控 自动化` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 15:06:27 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T06:09:38.341Z` (`2026-12-07 14:09:38.341 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime/ctime scans were empty; scoped repository working-tree status and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 15:24:45 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T06:20:38.422Z` (`2026-12-07 14:20:38.422 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` custom-skill or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+## 2026-12-07 16:13:32 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T07:05:38.727Z` (`2026-12-07 15:05:38.727 CST`) was used as the exclusive lower bound.
+- Changes: `0 added / 53 modified / 0 confirmably deleted` skill-related files were observed. All 53 are a same-batch filesystem refresh under `/Users/baishangjituan/.codex/skills/.system/`; no project-repository files changed and scoped Git status/history were empty.
+- Exact modified paths and summaries:
+  - `/Users/baishangjituan/.codex/skills/.system/.codex-system-skills.marker` — modified; system-skill marker refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/SKILL.md` — modified; create-statusline skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/assets/statusline.py` — modified; statusline helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/references/statusline.d.ts` — modified; statusline type reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/LICENSE.txt` — modified; imagegen license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/SKILL.md` — modified; imagegen skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen-small.svg` — modified; imagegen icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen.png` — modified; imagegen asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/cli.md` — modified; CLI reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/codex-network.md` — modified; network reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/image-api.md` — modified; image API reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/prompting.md` — modified; prompting reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/sample-prompts.md` — modified; sample prompts refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/image_gen.py` — modified; image generation helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py` — modified; chroma-key helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/LICENSE.txt` — modified; openai-docs license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/SKILL.md` — modified; openai-docs skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai-small.svg` — modified; openai-docs icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai.png` — modified; openai-docs asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/codex-self-knowledge.md` — modified; self-knowledge reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/latest-model.md` — modified; model reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/mcp-diagnostics.md` — modified; MCP diagnostics reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-migration.md` — modified; model migration reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-selection.md` — modified; model selection reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/official-docs.md` — modified; official docs reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/prompting-guide.md` — modified; prompting guide refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrade-guide.md` — modified; upgrade guide refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md` — modified; model upgrade reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/fetch-codex-manual.mjs` — modified; manual-fetch helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info` — modified; model-info resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs` — modified; CommonJS model-info resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/SKILL.md` — modified; review-agent skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/SKILL.md` — modified; skill-creator instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator-small.svg` — modified; skill-creator icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator.png` — modified; skill-creator asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/license.txt` — modified; skill-creator license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/references/openai_yaml.md` — modified; OpenAI YAML reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/generate_openai_yaml.py` — modified; YAML generator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/init_skill.py` — modified; skill initializer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/quick_validate.py` — modified; skill validator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/LICENSE.txt` — modified; skill-installer license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/SKILL.md` — modified; skill-installer instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/agents/openai.yaml` — modified; agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer-small.svg` — modified; skill-installer icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer.png` — modified; skill-installer asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/github_utils.py` — modified; GitHub utility refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py` — modified; GitHub skill installer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/list-skills.py` — modified; skill lister refreshed.
+- New `.py` files: none. The 9 touched Python files are existing cross-platform CLI/helper utilities related to `create-statusline`, `imagegen`, `skill-creator`, and `skill-installer`; no platform-specific implementation was identified.
+- Deletions: none confirmable. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned; no deleted path is supported by this audit.
+- GitHub sync status: updated with a short pending-sync note because this new `.system` refresh batch should be reviewed during the next repository sync. The external system-skill files remain outside the project repository and are not automatically committed.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 17:19:18 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T08:23:39.150Z` (`2026-12-07 16:23:39.150 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, untracked-file, tracked-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 18:18:31 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T09:13:39.539Z` (`2026-12-07 17:13:39.539 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink filesystem scans were empty; scoped repository working-tree status and all-ref Git history for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更监控 上次运行 项目约定` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 18:21:42 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T09:18:39.564Z` (`2026-12-07 17:18:39.564 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime filesystem scans were empty; scoped repository working-tree status, tracked deletions, untracked files, and all-ref Git history for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 19:22:29 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T10:20:40.158Z` (`2026-12-07 18:20:40.158 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-deletion, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更 监控 GitHub 同步` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 20:20:05 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T11:17:40.813Z` (`2026-12-07 19:17:40.813 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree status and all-ref Git history for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能变更监控 自动化 运行记录` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, and automation memory.
+
+## 2026-12-07 20:24:04 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T11:21:40.861Z` (`2026-12-07 19:21:40.861 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, untracked-file, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 21:26:00 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T12:23:11.553Z` (`2026-12-07 20:23:11.553 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, tracked-deletion, untracked-file, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated by this run.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; `Vault 中未找到依据` and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 22:19:44 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T13:18:42.091Z` (`2026-12-07 21:18:42.091 CST`) was used as the exclusive lower bound.
+- Changes: `0 added / 53 modified / 0 confirmably deleted`. All 53 filesystem-observed modifications share timestamp `2026-12-07 14:07:29 CST` and are under the external `/Users/baishangjituan/.codex/skills/.system/` tree. Content diffs are unavailable for this unversioned external tree, so the entries below record path-level refreshes rather than inferred semantic edits.
+- Exact modified paths:
+  - `/Users/baishangjituan/.codex/skills/.system/.codex-system-skills.marker` — modified; system-skill marker refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/SKILL.md` — modified; review-agent instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/review-agent/agents/openai.yaml` — modified; review-agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/SKILL.md` — modified; statusline skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/agents/openai.yaml` — modified; statusline agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/assets/statusline.py` — modified; statusline helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/create-statusline/references/statusline.d.ts` — modified; statusline type reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/LICENSE.txt` — modified; image-generation license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/SKILL.md` — modified; image-generation skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/agents/openai.yaml` — modified; image-generation agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen-small.svg` — modified; image-generation small icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/assets/imagegen.png` — modified; image-generation asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/cli.md` — modified; image-generation CLI reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/codex-network.md` — modified; image-generation network reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/image-api.md` — modified; image API reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/prompting.md` — modified; image prompting reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/references/sample-prompts.md` — modified; image prompt examples refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/image_gen.py` — modified; image-generation CLI helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/imagegen/scripts/remove_chroma_key.py` — modified; image background utility refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/LICENSE.txt` — modified; OpenAI docs skill license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/SKILL.md` — modified; OpenAI docs skill instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/agents/openai.yaml` — modified; OpenAI docs agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai-small.svg` — modified; OpenAI docs small icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/assets/openai.png` — modified; OpenAI docs asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/codex-self-knowledge.md` — modified; Codex self-knowledge reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/latest-model.md` — modified; latest-model reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/mcp-diagnostics.md` — modified; MCP diagnostics reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-migration.md` — modified; model migration reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/model-selection.md` — modified; model selection reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/official-docs.md` — modified; official docs reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/prompting-guide.md` — modified; prompting reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrade-guide.md` — modified; upgrade reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/references/upgrading-to-gpt-6-astra.md` — modified; GPT-6 Astra upgrade reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/fetch-codex-manual.mjs` — modified; Codex manual fetch helper refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info` — modified; latest-model resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/openai-docs/scripts/resolve-latest-model-info.cjs` — modified; CommonJS latest-model resolver refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/SKILL.md` — modified; skill-creator instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/agents/openai.yaml` — modified; skill-creator agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator-small.svg` — modified; skill-creator small icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/assets/skill-creator.png` — modified; skill-creator asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/license.txt` — modified; skill-creator license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/references/openai_yaml.md` — modified; OpenAI YAML reference refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/generate_openai_yaml.py` — modified; YAML generator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/init_skill.py` — modified; skill initializer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-creator/scripts/quick_validate.py` — modified; skill validator refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/LICENSE.txt` — modified; skill-installer license file refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/SKILL.md` — modified; skill-installer instructions refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/agents/openai.yaml` — modified; skill-installer agent metadata refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer-small.svg` — modified; skill-installer small icon refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/assets/skill-installer.png` — modified; skill-installer asset refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/github_utils.py` — modified; GitHub utility refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py` — modified; GitHub skill installer refreshed.
+  - `/Users/baishangjituan/.codex/skills/.system/skill-installer/scripts/list-skills.py` — modified; skill lister refreshed.
+- New `.py` files: none. The 9 touched Python files are existing cross-platform CLI/helper utilities related to `create-statusline`, `imagegen`, `skill-creator`, and `skill-installer`; no platform-specific implementation was identified.
+- Deletions: none confirmable. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned; no deleted path is supported by this audit. The project repository scoped trees also had no tracked deletions or post-baseline changes.
+- GitHub sync status: updated with a short pending-sync note because this new external `.system` refresh batch should be reviewed during the next repository sync. The external system-skill files remain outside the project repository and are not automatically committed.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 22:27:48 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T13:25:12.169Z` (`2026-12-07 21:25:12.169 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime/ctime scans were empty; scoped repository working-tree, staged-diff, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated by this run.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
+## 2026-12-07 23:19:58 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T14:18:43.046Z` (`2026-12-07 22:18:43.046 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file mtime scans, symlink inspection, scoped repository working-tree checks, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated by this run.
+- Obsidian readback: not required for this filesystem-only delta audit; no knowledge-base, historical-decision, deployment-state, device-state, business-rule, or prior-session conclusion was used.
+
+## 2026-12-07 23:25:28 CST (+0800) — Run completion
+
+- Baseline: scheduler-provided previous-run checkpoint `2026-12-07T14:26:43.143Z` (`2026-12-07 22:26:43.143 CST`) was used as the exclusive lower bound.
+- Changes: none — `0 added / 0 modified / 0 confirmably deleted` skill-related or supporting-automation files were found after the baseline in `/Users/baishangjituan/.codex/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skills/`, `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/skill-center/`, or `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/automation/`. Exact changed-file paths: none.
+- Evidence: post-baseline regular-file and symlink mtime scans were empty; scoped repository working-tree, staged-diff, untracked-file, and all-ref Git-history checks for `skills/`, `skill-center/`, and `automation/` were also empty. The external `/Users/baishangjituan/.codex/skills/` tree is unversioned, so standalone deletions cannot be independently confirmed; none is supported by this audit.
+- New `.py` files: none detected; purpose, related skill, and cross-platform/platform-specific classification do not apply.
+- GitHub sync status: unchanged because no new custom-skill change batch was discovered; `/Users/baishangjituan/Documents/New project/github-ready/multi-platform-content-pipeline/docs/automation/github-sync-status.md` was not updated by this run.
+- Obsidian readback: required preflight query `技能 变更 监控` timed out connecting to `192.168.1.10:22` (`Operation timed out`). No Obsidian Markdown was read; Vault 中未找到依据 and no Obsidian relative source path is available. This filesystem-only delta audit relies on scheduler metadata, local filesystem metadata, scoped Git audit, automation memory, and the monitor ledger.
+
