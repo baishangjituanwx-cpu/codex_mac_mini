@@ -9370,6 +9370,14 @@
 - 新发现 53 项外部系统技能树变更：`/Users/baishangjituan/.codex/skills/.system/` 下的技能说明、代理元数据、参考资料、资源和辅助脚本同批次刷新；项目仓库 `skills/`、`skill-center/`、`automation/` 未变更，也没有可确认的新 `.py` 文件。
 - 后续 GitHub 同步应审阅该批次；这些路径位于仓库外，当前不会自动进入项目提交。
 
+## 2026-12-08 00:04:07 CST (+0800) GitHub 夜间同步执行记录
+
+- 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-07 22:04:04 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此本轮允许同步。
+- Obsidian 回读：已执行只读预检（查询“GitHub 夜间同步 Windows Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
+- 检查结果：工作树无新的已跟踪修改；未发现新的 generic Python takeover、Mac-compatible Python、Windows bridge、deployment 实现或需同步的 `.py` 内容。仅有预先存在的未跟踪 `.tmp-sb-detail-2893149213602873345.jpg`，未纳入提交。
+- 分支与提交：`codex/default-python-sync` 追加本执行记录；本轮未发现需要按平台分类的实现文件。提交消息、推送结果和远端 tip 将在提交后核验。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
+
 ## 2026-12-07 23:57:30 CST (+0800) GitHub 夜间同步执行记录
 
 - 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-07 22:04:04 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此本轮允许同步。
