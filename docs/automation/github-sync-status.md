@@ -9400,3 +9400,11 @@
 - 分支与提交：`codex/windows-version-20260411` 提交共享/Windows 台账增量与本分支执行记录，随后推送并核验远端 tip；默认分支对应提交为 `6729b5f`（`Sync December 8 automation ledgers`）。
 - 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的 Windows 实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
 
+## 2026-12-09 00:00:11 CST (+0800) Windows 分支同步执行记录
+
+- 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-08 22:03:54 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此本轮允许同步。
+- Obsidian 回读：已执行只读预检（查询“GitHub 夜间同步 Windows Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
+- 检查结果：Windows 分支已包含 12 月 8 日自动化台账增量；未发现新的 Windows bridge、deployment 实现或需同步的 `.py` 内容；本轮仅追加对应执行记录。
+- 分支与提交：`codex/windows-version-20260411` 基线提交为 `2573e9a`（`Sync December 8 Windows automation ledgers`），本轮追加记录后推送并核验远端 tip；默认分支对应基线为 `6729b5f`（`Sync December 8 automation ledgers`）。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的 Windows 实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
+
