@@ -9408,3 +9408,11 @@
 - 分支与提交：`codex/default-python-sync` 基线提交为 `6729b5f`（`Sync December 8 automation ledgers`），本轮追加记录后推送；`codex/windows-version-20260411` 基线提交为 `2573e9a`（`Sync December 8 Windows automation ledgers`），本轮追加对应记录后推送，并核验两条远端 tip。
 - 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
 
+## 2026-12-09 23:57:02 CST (+0800) GitHub 夜间同步执行记录
+
+- 前置判断：`docs/automation/windows-translation-status.md` 最新 dated entry 为 `2026-12-09 22:06:19 CST (+0800)`，确认 Mac / Windows 内容覆盖完整、内容性 Windows 转译缺口为 `0`；因此本轮允许同步。
+- Obsidian 回读：已执行只读预检（查询“GitHub 夜间同步 Windows Mac 完成”），但 SSH 到 `192.168.1.10:22` 超时；未读取任何 Obsidian Markdown，Vault 中未找到可核实本轮项目判断的依据，也无可提供的 Obsidian 相对路径。本轮依据为仓库状态台账与 Git 审计。
+- 检查结果：发现 `docs/automation/skill-change-monitor.md` 与 `docs/automation/windows-translation-status.md` 台账增量；未发现新的 generic Python takeover、Mac-compatible Python、Windows bridge、deployment 实现、`.py` 文件或未跟踪实现文件。
+- 分支与提交：`codex/default-python-sync` 提交并推送 `bb7af70`（`Sync December 9 automation ledgers`），随后追加本执行记录；`codex/windows-version-20260411` 从同一台账内容生成并推送 `0fe8d71`（`Sync December 9 automation ledgers`），随后追加对应执行记录。
+- 跳过项：`.tmp-sb-detail-2893149213602873345.jpg`、`.codex-*` / `.skill-monitor-*` 运行时产物、仓库外系统技能文件未提交；无新的实现内容需要分类；Windows 原生 PowerShell/OpenSSH、浏览器登录和端到端回归，以及既有 ESM/CJS 检查限制仍待相应环境处理。
+
